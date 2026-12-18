@@ -1,0 +1,8 @@
+<meta charset="UTF-8"> -> teclado brasileiro
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+viewport -> área visível da página
+width-device-width -> largura real do aparelho
+initial-scale=1 -> inicia sem zoom
+Não adicione user-scalable=no nem maximum-scale=1 a essa linha. Eles impedem o zoom e prejudicam quem precisa ampliar o texto
+
