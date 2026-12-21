@@ -6,3 +6,8 @@ width-device-width -> largura real do aparelho
 initial-scale=1 -> inicia sem zoom
 Não adicione user-scalable=no nem maximum-scale=1 a essa linha. Eles impedem o zoom e prejudicam quem precisa ampliar o texto
 
+the <q> -> aspas
+the <blockquote> -> tablespace pra encaixar o texto pro lado
+
+JPEG -> imagens comuns 
+PNG -> imagens com fundo transparente
