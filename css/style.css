@@ -1,27 +1,78 @@
-/* header */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}
 
-header {
+/* DARK MODE */
+:root {
+    --bg-header-color: #e8dbcc;
+    --text-header-color: #3c0318;
+}
+
+body.dark-mode {
+    --bg-header-color: #3c0318;
+    --text-header-color: #e8dbcc;
+}
+
+
+/* header - computador */
+
+ header {
+    display: flex; /* ativa flexbox */
+    flex-direction: row; /* direção dos elementos*/
+    flex-wrap: nowrap; /* permite ou impede quebra de linha */
+    justify-content: space-between; /* distribui elementos no eixo principal */
+    align-items: center; /* alinha no eixo transversal */
+    padding: 25px 40px; /* espaçamento interno */
+    margin: 0;
+
+    background-color: var(--bg-header-color);
+} 
+
+img#logo, img#darkmode {
+    width: 150px; /* defino largura */
+    height: auto; /* altura */
+    margin: 0;
+    padding: 0;
+}
+
+nav#header_menu {
+
+}
+
+ul#header_lista {
+    display: flex; /* transforma em conteiner css */
+    gap: 30px; /* espaçamento entre itens */
+    list-style: none; /* sem marcadores */
+
+    font-family: "Newsreader", serif; /*fonte desenhada importada*/
+    font-weight: 600;
+    
+    /*retirando espaços padrão*/
+    padding: 0;
+    margin: 0;
+}
+
+#header_lista a {
+    text-decoration: none;
+    color: var(--text-header-color);
+    font-size: 1.4rem;
+}
+
+button#button_darkmode {
     display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: space-between;
     align-items: center;
-    padding: 20px 30px;
-    background-color: rgb(73, 35, 4);
-}
-
-#logo {
-
-}
-
-#header_menu {
-
-}
-
-#header_lista {
-
+    justify-content: center;
+    width: 50px;
+    height: auto;
+    background: transparent;
+    border: none;
+    cursor: pointer;
 }
 
 #darkmode {
 
 }
+
+/* header - mediaquery */
