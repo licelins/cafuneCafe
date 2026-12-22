@@ -4,15 +4,13 @@ body {
     font-weight: 400;
 }
 
-/*
+/* DARK MODE */
+:root {
     --cor-vermelho-escuro: #640d14;
     --cor-bege: #e8dbcc;
     --cor-rosa: #eaadcl;
     --cor-amarelo: #d8973c;
-*/
 
-/* DARK MODE */
-:root {
     --cor-bege-claro: #f1e8de;
     --cor-bege-base: #e8dbcc;
     --cor-bege-medio: #dccabb;
@@ -24,6 +22,8 @@ body {
         var(--cor-bege-medio) 100%
     );
     --text-header-color: #3c0318;
+
+    --bg-main-color-1: #fffdfa;
 }
 
 body.dark-mode {
@@ -118,3 +118,35 @@ button#button_darkmode {
 }
 
 /* header - mediaquery */
+
+/* MENU PRINCIPAL ------- */
+
+/*seção 1*/
+
+#titulo {
+    font-family: "Newsreader", serif;
+    font-weight: 800;
+}
+
+section#seçao1 {
+    color: var(--cor-grad-vinho3);
+    background-color: var(--cor-bege-claro);
+    margin: 0;
+    display: flex;
+    width: 100%;
+}
+
+#parte1_seçao1 {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+}
+
+#parte2_seçao1 {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
