@@ -4,14 +4,42 @@ body {
     font-weight: 400;
 }
 
+/*
+    --cor-vermelho-escuro: #640d14;
+    --cor-bege: #e8dbcc;
+    --cor-rosa: #eaadcl;
+    --cor-amarelo: #d8973c;
+*/
+
 /* DARK MODE */
 :root {
-    --bg-header-color: #e8dbcc;
+    --cor-bege-claro: #f1e8de;
+    --cor-bege-base: #e8dbcc;
+    --cor-bege-medio: #dccabb;
+
+    --bg-header-color: radial-gradient(
+        circle,
+        var(--cor-bege-claro) 16%,
+        var(--cor-bege-base) 64%,
+        var(--cor-bege-medio) 100%
+    );
     --text-header-color: #3c0318;
 }
 
 body.dark-mode {
-    --bg-header-color: #3c0318;
+
+
+    --cor-grad-vinho: #4a0912;
+    --cor-grad-vinho2: #3c0e18;
+    --cor-grad-vinho3: #21070d;
+
+    --bg-header-color: radial-gradient(
+        circle,
+        var(--cor-grad-vinho) 16%,
+        var(--cor-grad-vinho2) 64%,
+        var(--cor-grad-vinho3) 100%
+
+    );
     --text-header-color: #e8dbcc;
 }
 
@@ -27,7 +55,8 @@ body.dark-mode {
     padding: 25px 40px; /* espaçamento interno */
     margin: 0;
 
-    background-color: var(--bg-header-color);
+    background: var(--cor-bege-claro);
+    background: var(--bg-header-color);
 } 
 
 img#logo, img#darkmode {
@@ -37,17 +66,13 @@ img#logo, img#darkmode {
     padding: 0;
 }
 
-nav#header_menu {
-
-}
-
 ul#header_lista {
     display: flex; /* transforma em conteiner css */
     gap: 30px; /* espaçamento entre itens */
     list-style: none; /* sem marcadores */
 
     font-family: "Newsreader", serif; /*fonte desenhada importada*/
-    font-weight: 600;
+    font-weight: 800;
     
     /*retirando espaços padrão*/
     padding: 0;
@@ -58,6 +83,27 @@ ul#header_lista {
     text-decoration: none;
     color: var(--text-header-color);
     font-size: 1.4rem;
+
+    position: relative /*referência de posicionamento para a linha*/;
+    display: inline-block; /*Faz o link se comportar como um bloco em linha, permitindo controlar melhor suas dimensões.*/
+
+}
+
+/* criando o efeito de linha abaixo dos links acima*/
+#header_lista a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: currentColor;
+    transition: width 0.3s ease;
+}
+
+#header_lista a:hover::after,
+#header_lista a:focus-visible::after {
+    width: 100%;
 }
 
 button#button_darkmode {
@@ -69,10 +115,6 @@ button#button_darkmode {
     background: transparent;
     border: none;
     cursor: pointer;
-}
-
-#darkmode {
-
 }
 
 /* header - mediaquery */
