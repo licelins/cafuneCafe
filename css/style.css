@@ -1,6 +1,12 @@
 /* header */
 
 header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
     background-color: rgb(73, 35, 4);
 }
 
