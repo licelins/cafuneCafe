@@ -2,45 +2,33 @@ body {
     margin: 0;
     font-family: "Poppins", sans-serif;
     font-weight: 400;
+    box-sizing: border-box;
+    background: var(--background);
 }
 
 /* DARK MODE */
 :root {
-    --cor-vermelho-escuro: #640d14;
-    --cor-bege: #e8dbcc;
-    --cor-rosa: #eaadcl;
-    --cor-amarelo: #d8973c;
-
-    --cor-bege-claro: #f1e8de;
-    --cor-bege-base: #e8dbcc;
-    --cor-bege-medio: #dccabb;
-
-    --bg-header-color: radial-gradient(
-        circle,
-        var(--cor-bege-claro) 16%,
-        var(--cor-bege-base) 64%,
-        var(--cor-bege-medio) 100%
-    );
-    --text-header-color: #3c0318;
-
-    --bg-main-color-1: #fffdfa;
+    --background: #faf5ea;
+    --header: #f2e5c5;
+    --superficie: #f2e5c5; /*elementos que ficam sobre o fundo principal.*/
+    --texto-principal: #3A000C;
+    --texto: #65422E;
+    --destaque: #3A000C; /*elementos com os quais o usuário pode interagir.*/
+    --hover: #75162e; /*Interação ao passar o mouse*/
+    --faixa: #3a000c; /*seções maiores que precisam se diferenciar do restante da página.*/
+    --borda: #d8c6a4; /*delimitar visualmente elementos.*/
 }
 
 body.dark-mode {
-
-
-    --cor-grad-vinho: #4a0912;
-    --cor-grad-vinho2: #3c0e18;
-    --cor-grad-vinho3: #21070d;
-
-    --bg-header-color: radial-gradient(
-        circle,
-        var(--cor-grad-vinho) 16%,
-        var(--cor-grad-vinho2) 64%,
-        var(--cor-grad-vinho3) 100%
-
-    );
-    --text-header-color: #e8dbcc;
+    --background: #2d120d;
+    --header: #3a000c;
+    --superficie: #3a000c;
+    --texto-principal: #F2E5C5;
+    --texto: #D8C6A4;
+    --destaque: #f2e5c5;
+    --hover: #75162e;
+    --faixa: #3a000c;
+    --borda: #65422e;
 }
 
 
@@ -54,9 +42,7 @@ body.dark-mode {
     align-items: center; /* alinha no eixo transversal */
     padding: 25px 40px; /* espaçamento interno */
     margin: 0;
-
-    background: var(--cor-bege-claro);
-    background: var(--bg-header-color);
+    background-color: var(--header);
 } 
 
 img#logo, img#darkmode {
@@ -81,7 +67,7 @@ ul#header_lista {
 
 #header_lista a {
     text-decoration: none;
-    color: var(--text-header-color);
+    color: var(--texto-principal);
     font-size: 1.4rem;
 
     position: relative /*referência de posicionamento para a linha*/;
@@ -126,27 +112,98 @@ button#button_darkmode {
 #titulo {
     font-family: "Newsreader", serif;
     font-weight: 800;
+    color: var(--texto-principal);
 }
 
-section#seçao1 {
-    color: var(--cor-grad-vinho3);
-    background-color: var(--cor-bege-claro);
+section#secao1 {
+    color: var(--texto);
+    background-color: var(--background);
     margin: 0;
     display: flex;
     width: 100%;
 }
 
-#parte1_seçao1 {
+#apresentacao {
     width: 50%;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 40px;
+    padding: 30px;
 }
 
-#parte2_seçao1 {
+#carrossel {
     width: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
+    position: relative;
+
+    flex-direction: column;
+}
+
+#area_imagem {
+    width: 70%;
+    position: relative;
+}
+
+#slides {
+    margin: 0;
+    width: 100%;
+    height: 300px; 
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.img_carrossel {
+    display: none;
+    width: 50%;
+    height: auto;
+    object-fit: contain;
+}
+
+.img_carrossel.ativo {
+    display: block;
+}
+
+#botao_anterior, #botao_proximo {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background-color: var(--superficie);
+    color: var(--destaque);
+    cursor: pointer;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+#botao_anterior {
+    left: 50px;
+}
+
+#botao_proximo {
+    right: 50px;
+}
+
+#indicadores {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.indicador {
+    width: 10px;
+    height: 10px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--destaque);
+    opacity: 0.4;
+    cursor: pointer;
+}
+
+.indicador.ativo {
+    opacity: 1;
 }

@@ -7,7 +7,8 @@
             <meta name="description" content="Site da cafeteria Cafuné Café">
             <link rel="icon" href="../img/logo.png">
             <link rel="stylesheet" href="../css/style.css">
-            <script src="../js/app.js" defer></script>
+            <script src="../js/darkmode.js" defer></script>
+            <script src="../js/carrossel.js" defer></script>
 
             <link rel="preconnect" href="https://fonts.googleapis.com">
             <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,21 +39,34 @@
         </header>
 
         <main>
-            <section id="seçao1">
-                <div id="parte1_seçao1" class="seçao1">
+            <section id="secao1">
+                <section id="apresentacao" class="secao1">
                     <h1 id="titulo">Café artesanal, feito com calma</h1>
-                    <p>Na Cafuné, acreditamos que os melhores momentos merecem ser apreciados sem pressa. <br><br>
+                    <p>Na Cafuné, acreditamos que os melhores momentos merecem ser apreciados sem pressa.</p>
+                    <p>Cada xícara é preparada com carinho, ingredientes selecionados e aquele toque especial que transforma uma simples pausa em um momento aconchegante.</p>
+                    <p>Seja para começar o dia, encontrar alguém querido ou simplesmente aproveitar sua própria companhia, sempre existe um motivo para um Cafuné.</p>
+                    <p><strong>Mais que café, um carinho em forma de xícara. ♡ </strong></p>
+                </section>
 
-                    Cada xícara é preparada com carinho, ingredientes selecionados e aquele toque especial que transforma uma simples pausa em um momento aconchegante. <br><br>
+                <section id="carrossel" class="secao1">
+                    <section id="area_imagem">
+                        <figure id="slides" class="secao1">
+                            <img class="img_carrossel ativo" src="../img/carrossel/imagem1.jpeg" alt="">
+                            <img class="img_carrossel" src="../img/carrossel/imagem2.jpeg" alt="">
+                            <img class="img_carrossel" src="../img/carrossel/imagem3.jpeg" alt="">
+                            <img class="img_carrossel" src="../img/carrossel/imagem4.jpeg" alt="">
+                        </figure>
+                        <button id="botao_anterior" type="button">←</button>
+                        <button id="botao_proximo" type="button">→</button>
+                </section>
 
-                    Seja para começar o dia, encontrar alguém querido ou simplesmente aproveitar sua própria companhia, sempre existe um motivo para um Cafuné. <br><br>
-
-                    <strong>Mais que café, um carinho em forma de xícara. ♡ </strong></p>
-                </div>
-
-                <div id="parte2_seçao1" class="seçao1">
-
-                </div>
+                    <section id="indicadores">
+                        <button type="button" aria-label="Ir para a imagem 1" class="indicador ativo"></button>
+                        <button type="button" aria-label="Ir para a imagem 2" class="indicador"></button>
+                        <button type="button" aria-label="Ir para a imagem 3" class="indicador"></button>
+                        <button type="button" aria-label="Ir para a imagem 4" class="indicador"></button>
+                    </section>
+                </section>    
             </section>
 
             <section></section>
